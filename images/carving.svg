@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 395"><rect width="860" height="395" fill="white"/>
+<text x="430.0" y="30.0" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">how carving works, seen from above</text>
+<rect x="26.8" y="61.8" width="246.4" height="246.4" rx="4" fill="#f5f6f7" stroke="#bbb" stroke-width="1.5" />
+<path d="M33.0 61.8L122.7 307.8L272.8 307.8L272.8 277.4L194.0 61.8Z" stroke="#222" stroke-width="1.5" fill="#8fb3e0" />
+<path d="M208.5 101.4L170.2 101.4L169.8 142.8L155.3 141.0L144.3 141.0L125.4 143.6L107.3 149.8L99.4 154.2L92.4 159.5L86.2 166.1L83.1 170.9L80.5 177.5L79.6 182.8L80.0 189.8L81.4 194.7L84.4 200.8L88.4 206.1L96.8 213.6L111.3 221.5L125.4 225.9L144.3 228.6L161.0 228.1L180.8 224.2L194.9 218.4L207.2 210.1L213.4 203.5L216.4 198.6L219.1 192.0L220.0 186.8L219.5 179.7L217.3 172.7L213.4 166.1L208.5 160.8Z" stroke="#222" stroke-width="1.5" fill="#f0c36b" />
+<text x="150.0" y="335.0" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">1 photo</text>
+<rect x="306.8" y="61.8" width="246.4" height="246.4" rx="4" fill="#f5f6f7" stroke="#bbb" stroke-width="1.5" />
+<path d="M429.1 91.3L355.6 178.8L370.6 219.8L465.6 236.5L515.8 176.2L488.1 101.4Z" stroke="#222" stroke-width="1.5" fill="#8fb3e0" />
+<path d="M488.5 101.4L450.2 101.4L449.8 142.8L435.3 141.0L424.3 141.0L405.4 143.6L387.3 149.8L379.4 154.2L372.4 159.5L366.2 166.1L363.1 170.9L360.5 177.5L359.6 182.8L360.0 189.8L361.4 194.7L364.4 200.8L368.4 206.1L376.8 213.6L391.3 221.5L405.4 225.9L424.3 228.6L441.0 228.1L460.8 224.2L474.9 218.4L487.2 210.1L493.4 203.5L496.4 198.6L499.1 192.0L500.0 186.8L499.5 179.7L497.3 172.7L493.4 166.1L488.5 160.8Z" stroke="#222" stroke-width="1.5" fill="#f0c36b" />
+<text x="430.0" y="335.0" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">3 photos</text>
+<rect x="586.8" y="61.8" width="246.4" height="246.4" rx="4" fill="#f5f6f7" stroke="#bbb" stroke-width="1.5" />
+<path d="M768.1 101.4L730.2 101.4L677.0 138.8L652.4 159.5L646.2 166.1L643.1 170.9L640.5 177.5L639.6 183.2L640.0 189.8L641.4 194.7L644.4 200.8L648.4 206.1L656.8 213.6L671.3 221.5L687.1 226.4L703.8 228.6L725.0 227.7L740.8 224.2L754.9 218.4L767.2 210.1L773.4 203.5L776.4 198.6L778.6 193.4L780.0 186.3L776.9 148.9Z" stroke="#222" stroke-width="1.5" fill="#8fb3e0" />
+<path d="M768.5 101.4L730.2 101.4L729.8 142.8L715.3 141.0L704.3 141.0L685.4 143.6L667.3 149.8L659.4 154.2L652.4 159.5L646.2 166.1L643.1 170.9L640.5 177.5L639.6 182.8L640.0 189.8L641.4 194.7L644.4 200.8L648.4 206.1L656.8 213.6L671.3 221.5L685.4 225.9L704.3 228.6L721.0 228.1L740.8 224.2L754.9 218.4L767.2 210.1L773.4 203.5L776.4 198.6L779.1 192.0L780.0 186.8L779.5 179.7L777.3 172.7L773.4 166.1L768.5 160.8Z" stroke="#222" stroke-width="1.5" fill="#f0c36b" />
+<text x="710.0" y="335.0" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">36 photos</text>
+<rect x="120.0" y="362.0" width="14.0" height="14.0" rx="2" fill="#f0c36b" stroke="#222" stroke-width="1.5" />
+<text x="140.0" y="374.0" font-family="sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="normal">the real object</text>
+<rect x="270.0" y="362.0" width="14.0" height="14.0" rx="2" fill="#8fb3e0" stroke="#222" stroke-width="1.5" />
+<text x="290.0" y="374.0" font-family="sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="normal">extra the code still thinks is there. every new angle cuts more away</text>
+</svg>

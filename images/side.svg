@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650"><rect width="900" height="650" fill="white"/>
+<path d="M20 588.0H860" stroke="#222" stroke-width="2" fill="none" />
+<rect x="403.0" y="566.4" width="396.0" height="21.6" rx="2" fill="#8fb3e0" stroke="#222" stroke-width="1.5" />
+<rect x="97.0" y="505.2" width="306.0" height="82.8" rx="4" fill="#8fb3e0" stroke="#222" stroke-width="1.5" />
+<path d="M770.5 463.1L772.3 449.0L773.7 434.9L774.7 420.7L775.3 406.4L775.6 392.2L775.5 378.0L774.9 363.8L774.0 349.6L772.8 335.4L771.1 321.2L769.0 307.2L766.6 293.1L763.8 279.2L760.6 265.3L757.0 251.5L753.1 237.8L748.8 224.3L744.1 210.8L739.1 197.5L733.7 184.3L727.9 171.3L721.9 158.5L715.4 145.8L708.6 133.2L701.5 120.9L694.0 108.8L686.3 96.9L678.2 85.2L669.8 73.7L689.9 58.5L698.7 70.6L707.2 82.8L715.3 95.3L723.1 108.0L730.6 120.9L737.7 134.1L744.5 147.4L750.9 160.8L756.9 174.5L762.5 188.3L767.8 202.2L772.7 216.3L777.2 230.5L781.3 244.9L785.1 259.3L788.4 273.9L791.4 288.5L793.9 303.2L796.1 317.9L797.8 332.8L799.2 347.6L800.1 362.5L800.7 377.4L800.8 392.3L800.5 407.2L799.9 422.1L798.8 437.0L797.3 451.9L795.4 466.7Z" stroke="#222" stroke-width="1.5" fill="#8fb3e0" />
+<rect x="770.2" y="454.8" width="25.2" height="115.2" rx="2" fill="#8fb3e0" stroke="#222" stroke-width="1.5" />
+<rect x="224.8" y="517.8" width="50.4" height="34.2" rx="2" fill="#8a8f96" stroke="#222" stroke-width="1.5" />
+<rect x="245.5" y="489.0" width="9.0" height="28.8" rx="0" fill="#444" stroke="#222" stroke-width="1.5" />
+<rect x="97.0" y="480.0" width="306.0" height="9.0" rx="1" fill="#8fb3e0" stroke="#222" stroke-width="1.5" />
+<circle cx="124.0" cy="497.1" r="7" fill="#eee" stroke="#222" stroke-width="1.5"/>
+<circle cx="376.0" cy="497.1" r="7" fill="#eee" stroke="#222" stroke-width="1.5"/>
+<path d="M48.4 588.0V210.0" stroke="#8fb3e0" stroke-width="8" fill="none" />
+<rect x="160.0" y="300.0" width="180.0" height="180.0" rx="2" fill="#f4e7cc" stroke="#222" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M732.4 390.0L250.0 390.0" stroke="#d23b3b" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+<path d="M667.8 148.8L250.0 390.0" stroke="#d23b3b" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+<g transform="translate(754.0 390.0) rotate(0)" opacity="1"><rect x="0" y="-22" width="16" height="44" rx="3" fill="#7fbf8a" stroke="#222" stroke-width="1.5"/><rect x="-9" y="-8" width="9" height="16" fill="#444"/></g>
+<g transform="translate(736.8 259.6) rotate(-15)" opacity="0.35"><rect x="0" y="-22" width="16" height="44" rx="3" fill="#7fbf8a" stroke="#222" stroke-width="1.5"/><rect x="-9" y="-8" width="9" height="16" fill="#444"/></g>
+<g transform="translate(686.5 138.0) rotate(-30)" opacity="1"><rect x="0" y="-22" width="16" height="44" rx="3" fill="#7fbf8a" stroke="#222" stroke-width="1.5"/><rect x="-9" y="-8" width="9" height="16" fill="#444"/></g>
+<circle cx="250.0" cy="390.0" r="3.5" fill="#d23b3b"/>
+<rect x="493.0" y="526.8" width="153.0" height="39.6" rx="2" fill="#7fbf8a" stroke="#222" stroke-width="1.5" />
+<text x="568.6" y="552.0" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">raspberry pi</text>
+<text x="250.0" y="285.6" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">biggest object: 100 x 100mm</text>
+<text x="547.0" y="382.8" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#d23b3b" font-weight="bold">280mm</text>
+<text x="811.6" y="395.4" font-family="sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="normal">low camera</text>
+<text x="610.0" y="75.0" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">high camera, 30° up</text>
+<text x="797.2" y="246.0" font-family="sans-serif" font-size="12" text-anchor="start" fill="#777" font-weight="normal">middle, 15°</text>
+<text x="48.4" y="195.6" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">backdrop</text>
+<text x="250.0" y="577.2" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">motor</text>
+<text x="109.6" y="537.6" font-family="sans-serif" font-size="12" text-anchor="start" fill="#222" font-weight="normal">base</text>
+<text x="300.4" y="537.6" font-family="sans-serif" font-size="11" text-anchor="start" fill="#222" font-weight="normal">balls carry the</text>
+<text x="300.4" y="550.2" font-family="sans-serif" font-size="11" text-anchor="start" fill="#222" font-weight="normal">weight</text>
+<text x="340.0" y="36.0" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">side view, to scale</text>
+<rect x="150.0" y="620.0" width="14.0" height="14.0" rx="2" fill="#8fb3e0" stroke="#222" stroke-width="1.5" />
+<text x="170.0" y="632.0" font-family="sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="normal">3d printed</text>
+<rect x="270.0" y="620.0" width="14.0" height="14.0" rx="2" fill="#7fbf8a" stroke="#222" stroke-width="1.5" />
+<text x="290.0" y="632.0" font-family="sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="normal">electronics</text>
+<text x="410.0" y="632.0" font-family="sans-serif" font-size="13" text-anchor="start" fill="#555" font-weight="normal">both cameras are the same one, moved between laps</text>
+</svg>
